@@ -18,7 +18,7 @@ To use our software tool, you need to have the following requirements:
 
 To download and install our software tool, follow these steps:
 
-1. Go to our GitHub repository (https://github.com/[username]/[repository name]).
+1. Go to our GitHub repository (https://github.com/kennyfh/PyCA/).
 2. Click the "Clone or download" button and select "Download ZIP".
 3. Extract the ZIP file on your computer.
 4. Open a console or terminal and navigate to the folder where you extracted the ZIP file.
