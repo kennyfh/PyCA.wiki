@@ -26,6 +26,6 @@ To download and install our software tool, follow these steps:
 
 ## Where can I get more help?
 
-On this wiki you will find detailed information on how to use our software tool and troubleshoot common issues. If you need further help or have any questions, don't hesitate to contact us through our GitHub repository or by sending an email to [email address].
+On this wiki you will find detailed information on how to use our software tool and troubleshoot common issues. If you need further help or have any questions, don't hesitate to contact us through our GitHub repository or by sending an email to [kenflohua@alum.us.es (Kenny)](mailto:kenflohua@alum.us.es) / [teojimenezlepe@hotmail.com (Teodoro)](mailto:teojimenezlepe@hotmail.com).
 
 We hope you enjoy using our software tool!
