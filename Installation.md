@@ -8,13 +8,13 @@ To use our software tool, you need to have the following requirements:
 * Pygame library: You can install them using the Python package manager (pip) or use anaconda. To install Pygame, run ```pip install pygame``` if you using pip or ```conda install -c conda-forge pygame``` if you using anaconda.
 * Tkinter library: To install Tkinter, run ``` pip install tkinter``` if you using pip or ``` anaconda ```conda install tkinter``` if you using anaconda.
 * Scipy library: To install scipy, run ```pip install scipy```. In anaconda it comes by default.
+* ImageIO library: To install imageio, run ```pip install imageio``` if you are using pip, and ```conda install -c conda-forge imageio``` if you use anaconda env.
 
 
 Alternatively, you can install the dependencies in your virtual environment using the following command:
 
 ```
 pip install -r requirements.txt
-
 ```
 (It only works if you have the repository and you are in the directory)
 
