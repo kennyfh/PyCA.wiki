@@ -1,6 +1,6 @@
 In this section we show some typical problems and their solution. If you have any other problems that are not listed, you can ask in the [issues section](https://github.com/kennyfh/PyCA/issues).
 
-# Problem 1: Problem running the program on Linux
+# Problem 1: Error to install tkinter on Linux
 
 When you try to install tkinter in Linux and you got the following error:
 
