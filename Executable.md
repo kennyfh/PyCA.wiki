@@ -6,5 +6,5 @@ If you don't wish to install the dependencies or for any other reason, you can d
 4. To be able to run the programme, perform the following step:
     * If you are in windows, run ```PyCA.exe```
     * If you are on GNU/Linux, open a terminal in the directory and run the following command:
-          ```bash ./PyCA```
+          ```./PyCA```
 5. Enjoy!
